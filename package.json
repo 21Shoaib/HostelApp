@@ -1,0 +1,20 @@
+{
+  "name": "hostelapp",
+  "version": "1.0.0",
+  "description": "A Hostel Management System built from scratch.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/21Shoaib/HostelApp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/21Shoaib/HostelApp/issues"
+  },
+  "homepage": "https://github.com/21Shoaib/HostelApp#readme"
+}
