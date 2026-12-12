@@ -2,9 +2,12 @@
   "name": "hostelapp",
   "version": "1.0.0",
   "description": "A Hostel Management System built from scratch.",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
   },
   "repository": {
     "type": "git",
@@ -16,5 +19,15 @@
   "bugs": {
     "url": "https://github.com/21Shoaib/HostelApp/issues"
   },
-  "homepage": "https://github.com/21Shoaib/HostelApp#readme"
+  "homepage": "https://github.com/21Shoaib/HostelApp#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "morgan": "^1.12.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
 }
